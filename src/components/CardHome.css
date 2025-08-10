@@ -1,0 +1,48 @@
+.card-home {
+    background-color: #f5f5f5;
+    border-radius: 8px;
+    padding: 16px;
+    width: 100%;        /* بزار عرض کارت 100% باشه */
+    max-width: 350px;   /* ولی بیشتر از 350 نشه */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    margin: 10px auto;  /* وسط چین در صفحه‌های کوچیک */
+    box-sizing: border-box;
+  }
+  
+  
+  .card-home-title {
+    font-weight: 700;
+    font-size: 1.2rem;
+    margin-bottom: 8px;
+  }
+  
+  .card-home-body {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 8px;
+  }
+  
+  .card-home-price {
+    font-size: 1.5rem;
+    font-weight: 600;
+  }
+  
+  .card-home-rate {
+    display: flex;
+    align-items: center;
+    font-size: 1.1rem;
+    font-weight: 600;
+  }
+  
+  .card-home-desc {
+    font-size: 0.9rem;
+    color: #666;
+  }
+  .home-row {
+    display: flex;
+    flex-wrap: wrap;  /* اجازه می‌ده وقتی صفحه کوچیک شد، کارت‌ها بریزن خط بعدی */
+    gap: 10px;        /* فاصله کارت‌ها */
+    justify-content: center; /* وسط چین کارت‌ها */
+  }
+  

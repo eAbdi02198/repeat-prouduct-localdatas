@@ -1,0 +1,83 @@
+.user-pages {
+    width: 90%;
+    max-width: 900px;
+    margin: 30px auto;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border-collapse: collapse;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    border-radius: 8px;
+    overflow: hidden;
+    background: #fff;
+  }
+  
+  .user-row-heade {
+    display: flex;
+    background-color: #2c3e50; /* رنگ سرمه‌ای تیره */
+    color: #ecf0f1; /* سفید کمرنگ */
+    font-weight: 700;
+    padding: 12px 15px;
+    text-transform: uppercase;
+    font-size: 14px;
+    user-select: none;
+    border-bottom: 2px solid #34495e;
+  }
+  
+  .user-row {
+    display: flex;
+    padding: 12px 15px;
+    border-bottom: 1px solid #e1e4e8;
+    transition: background-color 0.3s ease;
+    cursor: default;
+  }
+  
+  .user-row:hover {
+    background-color: #f1f6f9; /* روشن شدن هنگام هاور */
+  }
+  
+  .user-col-head, .user-col {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* اگر می‌خوای ستون خاص عرض متفاوت داشته باشه، اینجا تغییر بده */
+  }
+  
+  .user-col:nth-child(3) { /* ستون آواتار */
+    justify-content: flex-start;
+  }
+  
+  .user-col img {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+  
+  /* اگر آواتار فقط لینک عکس است، باید در JSX عکس رو رندر کنیم */
+  .user-link {
+    display: inline-block;
+    padding: 6px 12px;
+    background-color: #1976d2; /* رنگ آبی MUI */
+    color: white;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0 2px 5px rgba(25, 118, 210, 0.4);
+  }
+  
+  .user-link:hover {
+    background-color: #115293;
+    box-shadow: 0 4px 15px rgba(17, 82, 147, 0.7);
+    text-decoration: none;
+    color: #fff;
+  }
+  
+  .user-link:active {
+    transform: scale(0.95);
+    transition: transform 0.1s ease;
+  }
+  
+
+  

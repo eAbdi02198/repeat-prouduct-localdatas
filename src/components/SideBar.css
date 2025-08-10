@@ -1,0 +1,87 @@
+.sidebar {
+    width: 220px;
+    background-color: #263238;
+    color: #eceff1;
+    height: 145vh;
+    padding: 20px 15px;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+  
+  .sidebar .col {
+    margin-bottom: 30px;
+  }
+  
+  .sidebar h3 {
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+    text-transform: capitalize;
+    border-bottom: 1px solid #37474f;
+    padding-bottom: 5px;
+  }
+  
+  .sidebar ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .sidebar ul li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 8px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+    font-size: 1rem;
+    min-height: 40px;  /* اضافه شد */
+  }
+  
+  .sidebar ul li:hover {
+    background-color: #455a64;
+  }
+  
+  .sidebar ul li .icon {
+    font-size: 20px;
+    color: #90caf9;
+  }
+  @media (max-width: 768px) {
+    .sidebar {
+      width: 60px;  /* کوچکتر شدن عرض */
+      padding: 10px 8px;
+      font-size: 0;  /* متن‌ها مخفی میشن یا میتونی نمایش‌شون کنترل کنی */
+      height: 100vh; /* اصلاح ارتفاع */
+    }
+  
+    .sidebar h3 {
+      display: none; /* عنوان‌ها مخفی */
+    }
+  
+    .sidebar ul li {
+      justify-content: center; /* آیکون وسط چین */
+      padding: 8px 0;
+      font-size: 0; /* متن مخفی */
+    }
+  
+    .sidebar ul li .icon {
+      font-size: 24px;
+      color: #90caf9;
+    }
+  }
+  .sidebar-link {
+    text-decoration: none;    /* حذف خط زیر لینک */
+    color: #fff;              /* رنگ متن */
+    font-weight: 500;
+    padding: 5px 10px;
+    border-radius: 5px;
+    display: inline-block;
+    transition: background-color 0.3s, color 0.3s;
+  }
+  
+  .sidebar-link:hover {
+    background-color: #007bff; /* آبی روشن برای هاور */
+    color: white;              /* رنگ متن سفید هنگام هاور */
+    cursor: pointer;
+  }
+  
+  

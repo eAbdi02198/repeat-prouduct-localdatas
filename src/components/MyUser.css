@@ -1,0 +1,90 @@
+/* MyUser.css */
+
+/* والد فلکس */
+.my-user {
+    display: flex;
+    flex-direction: row; /* کنار هم */
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 20px;
+    background-color: #f5f6fa;
+  }
+  
+  /* ستون اول */
+  .newuser {
+    flex: 1;
+    min-width: 250px;
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  /* استایل لیست کاربران */
+  .newuser ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  
+  .newuser li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 8px 0;
+    border-bottom: 1px solid #eee;
+  }
+  
+  .user-image {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+  
+  .user-name {
+    font-weight: bold;
+  }
+  
+  .user-position {
+    font-size: 0.85rem;
+    color: gray;
+  }
+  
+  /* ستون دوم */
+  .lasttransitionusers {
+    flex: 2;
+    min-width: 350px;
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    overflow-x: auto;
+  }
+  
+  /* جدول تراکنش‌ها */
+  .lasttransitionusers table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  
+  .lasttransitionusers th,
+  .lasttransitionusers td {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+  }
+  
+  .lasttransitionusers th {
+    background-color: #f0f0f0;
+    font-weight: bold;
+  }
+  
+  /* ریسپانسیو برای موبایل */
+  @media (max-width: 768px) {
+    .my-user {
+      flex-direction: column;
+    }
+  }
+  

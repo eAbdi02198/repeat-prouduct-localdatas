@@ -1,25 +1,21 @@
-import logo from './logo.svg';
+import { useRoutes } from 'react-router-dom';
 import './App.css';
+import { routes } from './data';
+import TopBar from './components/TopBar';
+import SideBar from './components/SideBar';
 
-function App() {
+export default function App() {
+  let routi = useRoutes(routes);
+
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+      <TopBar />
+      <div className="app-container">
+        <SideBar />
+        <main className="main-content">
+          {routi}  {/* اینجا محتوای صفحه‌های مختلف لود میشن */}
+        </main>
+      </div>
     </div>
   );
 }
-
-export default App;

@@ -1,0 +1,46 @@
+.special-prouduct {
+    max-width: 400px;
+    margin: 40px auto;
+    padding: 25px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    text-align: center;
+    font-family: 'Vazir', sans-serif; /* فونت فارسی زیبا */
+    color: #333;
+  }
+  
+  .special-prouduct-img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+    transition: transform 0.3s ease;
+  }
+  
+  .special-prouduct-img:hover {
+    transform: scale(1.05);
+  }
+  
+  .special-prouduct h2 {
+    font-size: 28px;
+    margin-bottom: 15px;
+    color: #0077ff;
+  }
+  
+  .special-prouduct p {
+    font-size: 18px;
+    margin: 8px 0;
+    font-weight: 500;
+  }
+  
+  .special-prouduct p:first-of-type {
+    color: #2c3e50;
+  }
+  
+  .special-prouduct p:last-of-type {
+    color: #27ae60;
+    font-weight: 600;
+  }
+  

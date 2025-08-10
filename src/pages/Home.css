@@ -1,0 +1,13 @@
+.home-row{
+    display: flex;
+    flex-wrap: wrap; /* کارت‌ها وقتی جا کم شد برن خط بعد */
+    gap: 16px; 
+}
+@media (max-width: 600px) {
+    .home-row {
+      flex-direction: column;
+    }
+  }
+  .home{
+    height: auto !important;
+  }
