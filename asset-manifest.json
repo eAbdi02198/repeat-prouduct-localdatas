@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/repeat-prouduct-localdatas/static/css/main.26e6f60b.css",
+    "main.js": "/repeat-prouduct-localdatas/static/js/main.fc209c5b.js",
+    "index.html": "/repeat-prouduct-localdatas/index.html",
+    "main.26e6f60b.css.map": "/repeat-prouduct-localdatas/static/css/main.26e6f60b.css.map",
+    "main.fc209c5b.js.map": "/repeat-prouduct-localdatas/static/js/main.fc209c5b.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.26e6f60b.css",
+    "static/js/main.fc209c5b.js"
+  ]
+}
